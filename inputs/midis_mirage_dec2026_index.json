@@ -1,0 +1,220 @@
+{
+  "MIDIS-z17-1": [
+    {
+      "key": "MIDIS_z17_1__o005__F090W",
+      "obs": "o005",
+      "filter": "F090W",
+      "exptime_s": 21988.904000000002,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_1__o005__F115W",
+      "obs": "o005",
+      "filter": "F115W",
+      "exptime_s": 10994.452,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_1__o005__F444W",
+      "obs": "o005",
+      "filter": "F444W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.06291
+    },
+    {
+      "key": "MIDIS_z17_1__o006__F115W",
+      "obs": "o006",
+      "filter": "F115W",
+      "exptime_s": 10994.452,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_1__o006__F150W",
+      "obs": "o006",
+      "filter": "F150W",
+      "exptime_s": 15117.373000000001,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_1__o006__F356W",
+      "obs": "o006",
+      "filter": "F356W",
+      "exptime_s": 5497.228,
+      "pix_arcsec": 0.0629
+    },
+    {
+      "key": "MIDIS_z17_1__o009__F090W",
+      "obs": "o009",
+      "filter": "F090W",
+      "exptime_s": 21988.904000000002,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_1__o009__F115W",
+      "obs": "o009",
+      "filter": "F115W",
+      "exptime_s": 10994.452,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_1__o009__F200W",
+      "obs": "o009",
+      "filter": "F200W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_1__o009__F444W",
+      "obs": "o009",
+      "filter": "F444W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.06291
+    },
+    {
+      "key": "MIDIS_z17_1__o005__F200W",
+      "obs": "o005",
+      "filter": "F200W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_1__o006__F090W",
+      "obs": "o006",
+      "filter": "F090W",
+      "exptime_s": 1374.307,
+      "pix_arcsec": 0.03123
+    }
+  ],
+  "MIDIS-z17-2": [
+    {
+      "key": "MIDIS_z17_2__o005__F090W",
+      "obs": "o005",
+      "filter": "F090W",
+      "exptime_s": 21988.904000000002,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_2__o005__F115W",
+      "obs": "o005",
+      "filter": "F115W",
+      "exptime_s": 10994.452,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_2__o005__F200W",
+      "obs": "o005",
+      "filter": "F200W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_2__o005__F444W",
+      "obs": "o005",
+      "filter": "F444W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.06291
+    },
+    {
+      "key": "MIDIS_z17_2__o006__F090W",
+      "obs": "o006",
+      "filter": "F090W",
+      "exptime_s": 1374.307,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_2__o006__F115W",
+      "obs": "o006",
+      "filter": "F115W",
+      "exptime_s": 10994.452,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_2__o006__F150W",
+      "obs": "o006",
+      "filter": "F150W",
+      "exptime_s": 15117.373000000001,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_2__o006__F356W",
+      "obs": "o006",
+      "filter": "F356W",
+      "exptime_s": 5497.228,
+      "pix_arcsec": 0.0629
+    },
+    {
+      "key": "MIDIS_z17_2__o009__F090W",
+      "obs": "o009",
+      "filter": "F090W",
+      "exptime_s": 21988.904000000002,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_2__o009__F115W",
+      "obs": "o009",
+      "filter": "F115W",
+      "exptime_s": 10994.452,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_2__o009__F200W",
+      "obs": "o009",
+      "filter": "F200W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_2__o009__F444W",
+      "obs": "o009",
+      "filter": "F444W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.06291
+    }
+  ],
+  "MIDIS-z17-3": [
+    {
+      "key": "MIDIS_z17_3__o007__F200W",
+      "obs": "o007",
+      "filter": "F200W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z17_3__o007__F444W",
+      "obs": "o007",
+      "filter": "F444W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.06291
+    }
+  ],
+  "MIDIS-z25-1": [
+    {
+      "key": "MIDIS_z25_1__o009__F090W",
+      "obs": "o009",
+      "filter": "F090W",
+      "exptime_s": 21988.904000000002,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z25_1__o009__F115W",
+      "obs": "o009",
+      "filter": "F115W",
+      "exptime_s": 10994.452,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z25_1__o009__F200W",
+      "obs": "o009",
+      "filter": "F200W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.03123
+    },
+    {
+      "key": "MIDIS_z25_1__o009__F444W",
+      "obs": "o009",
+      "filter": "F444W",
+      "exptime_s": 13743.064999999999,
+      "pix_arcsec": 0.06291
+    }
+  ]
+}

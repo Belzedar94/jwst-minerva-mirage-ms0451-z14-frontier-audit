@@ -1,0 +1,62 @@
+{
+  "source": "Perez-Gonzalez et al. (2025, ApJ 991, 179, Table 2 & Table 3); Castellano et al. (2025, arXiv:2504.05893v2 Case 1)",
+  "targets": {
+    "MIDIS-z17-1": {
+      "ra": 53.2855134,
+      "dec": -27.87947,
+      "z_pub": 18.4,
+      "F277W_AB": 31.06,
+      "F277W_err": 0.15,
+      "F356W_AB": 31.26,
+      "F356W_err": 0.16,
+      "F444W_AB": 31.19,
+      "F444W_err": 0.16
+    },
+    "MIDIS-z17-2": {
+      "ra": 53.2797463,
+      "dec": -27.8653052,
+      "z_pub": 17.4,
+      "F277W_AB": 31.11,
+      "F277W_err": 0.16,
+      "F356W_AB": 31.84,
+      "F356W_err": 0.29,
+      "F444W_AB": 31.52,
+      "F444W_err": 0.19
+    },
+    "MIDIS-z17-3": {
+      "ra": 53.3068024,
+      "dec": -27.8557107,
+      "z_pub": 17.3,
+      "F277W_AB": 29.22,
+      "F277W_err": 0.05,
+      "F356W_AB": 30.12,
+      "F356W_err": 0.07,
+      "F444W_AB": 31.41,
+      "F444W_err": 0.14
+    },
+    "MIDIS-z25-1": {
+      "ra": 53.2322614,
+      "dec": -27.8652694,
+      "z_pub": 25.7,
+      "F277W_lim": 32.4,
+      "F356W_AB": 30.48,
+      "F356W_err": 0.1,
+      "F444W_AB": 30.6,
+      "F444W_err": 0.25
+    }
+  },
+  "uvlf_literature": {
+    "castellano2025_case1": {
+      "M_UV": -20.5,
+      "log10_phi": -5.6,
+      "err_plus": 0.34,
+      "err_minus": 0.44
+    },
+    "midis2025_table3": {
+      "M_UV": -18.29,
+      "log10_phi": -4.26,
+      "err_plus": 0.28,
+      "err_minus": 0.63
+    }
+  }
+}

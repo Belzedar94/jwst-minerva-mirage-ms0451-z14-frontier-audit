@@ -1,0 +1,11 @@
+{
+  "MS0451_full_3lw_arcmin2": 10.242,
+  "MS0451_wht_ge_0p50_arcmin2": 9.185,
+  "MIRAGE_total_lw_arcmin2": 26.69,
+  "MIRAGE_multiday_ge2obs_arcmin2": 18.69,
+  "MIRAGE_all3_lw_bands_arcmin2": 1.588,
+  "MINERVA_o001_o004_8band_header_polygon_arcmin2": 518.43,
+  "PRIMER_DJA_total_arcmin2": 378.0,
+  "MINERVA_x_PRIMER_empirical_overlap_arcmin2": 296.27,
+  "MINERVA_x_PRIMER_overlap_fraction": 0.7838
+}

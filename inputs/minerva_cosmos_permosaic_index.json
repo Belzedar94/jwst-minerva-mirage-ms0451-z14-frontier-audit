@@ -1,0 +1,480 @@
+{
+  "MoM-z14": {
+    "ra": 150.09332735531203,
+    "dec": 2.2731542621842284,
+    "mosaics": [
+      {
+        "key": "MoM_z14__F140M__o003",
+        "filter": "F140M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03122
+      },
+      {
+        "key": "MoM_z14__F182M__o003",
+        "filter": "F182M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03122
+      },
+      {
+        "key": "MoM_z14__F210M__o003",
+        "filter": "F210M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03122
+      },
+      {
+        "key": "MoM_z14__F250M__o003",
+        "filter": "F250M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.0629
+      },
+      {
+        "key": "MoM_z14__F300M__o003",
+        "filter": "F300M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.0629
+      },
+      {
+        "key": "MoM_z14__F360M__o003",
+        "filter": "F360M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.0629
+      },
+      {
+        "key": "MoM_z14__F460M__o003",
+        "filter": "F460M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "MoM_z14__F162M__o003",
+        "filter": "F162M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "MoM_z14__F140M__o004",
+        "filter": "F140M",
+        "obs": "o004",
+        "pa_deg": -68.548,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "MoM_z14__F182M__o004",
+        "filter": "F182M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "MoM_z14__F210M__o004",
+        "filter": "F210M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "MoM_z14__F250M__o004",
+        "filter": "F250M",
+        "obs": "o004",
+        "pa_deg": -68.06,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "MoM_z14__F300M__o004",
+        "filter": "F300M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "MoM_z14__F360M__o004",
+        "filter": "F360M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "MoM_z14__F460M__o004",
+        "filter": "F460M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06292
+      },
+      {
+        "key": "MoM_z14__F162M__o004",
+        "filter": "F162M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03124
+      }
+    ]
+  },
+  "COSMOS_35731": {
+    "ra": 150.133571,
+    "dec": 2.27102,
+    "mosaics": [
+      {
+        "key": "COSMOS_35731__F140M__o003",
+        "filter": "F140M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03122
+      },
+      {
+        "key": "COSMOS_35731__F182M__o003",
+        "filter": "F182M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03122
+      },
+      {
+        "key": "COSMOS_35731__F210M__o003",
+        "filter": "F210M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03122
+      },
+      {
+        "key": "COSMOS_35731__F250M__o003",
+        "filter": "F250M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.0629
+      },
+      {
+        "key": "COSMOS_35731__F300M__o003",
+        "filter": "F300M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.0629
+      },
+      {
+        "key": "COSMOS_35731__F360M__o003",
+        "filter": "F360M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.0629
+      },
+      {
+        "key": "COSMOS_35731__F460M__o003",
+        "filter": "F460M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_35731__F162M__o003",
+        "filter": "F162M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_35731__F140M__o004",
+        "filter": "F140M",
+        "obs": "o004",
+        "pa_deg": -68.548,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_35731__F182M__o004",
+        "filter": "F182M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_35731__F210M__o004",
+        "filter": "F210M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_35731__F250M__o004",
+        "filter": "F250M",
+        "obs": "o004",
+        "pa_deg": -68.06,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_35731__F300M__o004",
+        "filter": "F300M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_35731__F360M__o004",
+        "filter": "F360M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_35731__F460M__o004",
+        "filter": "F460M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06292
+      },
+      {
+        "key": "COSMOS_35731__F162M__o004",
+        "filter": "F162M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03124
+      }
+    ]
+  },
+  "COSMOS_84213": {
+    "ra": 150.167211,
+    "dec": 2.368995,
+    "mosaics": [
+      {
+        "key": "COSMOS_84213__F140M__o003",
+        "filter": "F140M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03122
+      },
+      {
+        "key": "COSMOS_84213__F182M__o003",
+        "filter": "F182M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03122
+      },
+      {
+        "key": "COSMOS_84213__F210M__o003",
+        "filter": "F210M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03122
+      },
+      {
+        "key": "COSMOS_84213__F250M__o003",
+        "filter": "F250M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.0629
+      },
+      {
+        "key": "COSMOS_84213__F300M__o003",
+        "filter": "F300M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.0629
+      },
+      {
+        "key": "COSMOS_84213__F360M__o003",
+        "filter": "F360M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.0629
+      },
+      {
+        "key": "COSMOS_84213__F460M__o003",
+        "filter": "F460M",
+        "obs": "o003",
+        "pa_deg": 107.934,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_84213__F162M__o003",
+        "filter": "F162M",
+        "obs": "o003",
+        "pa_deg": 107.445,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_84213__F140M__o004",
+        "filter": "F140M",
+        "obs": "o004",
+        "pa_deg": -68.548,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_84213__F182M__o004",
+        "filter": "F182M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_84213__F210M__o004",
+        "filter": "F210M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_84213__F250M__o004",
+        "filter": "F250M",
+        "obs": "o004",
+        "pa_deg": -68.06,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_84213__F300M__o004",
+        "filter": "F300M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_84213__F360M__o004",
+        "filter": "F360M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_84213__F460M__o004",
+        "filter": "F460M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06292
+      },
+      {
+        "key": "COSMOS_84213__F162M__o004",
+        "filter": "F162M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03124
+      }
+    ]
+  },
+  "COSMOS_107923": {
+    "ra": 150.107337,
+    "dec": 2.42878,
+    "mosaics": [
+      {
+        "key": "COSMOS_107923__F140M__o004",
+        "filter": "F140M",
+        "obs": "o004",
+        "pa_deg": -68.548,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_107923__F182M__o004",
+        "filter": "F182M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_107923__F210M__o004",
+        "filter": "F210M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_107923__F250M__o004",
+        "filter": "F250M",
+        "obs": "o004",
+        "pa_deg": -68.06,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_107923__F300M__o004",
+        "filter": "F300M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_107923__F360M__o004",
+        "filter": "F360M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_107923__F460M__o004",
+        "filter": "F460M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06292
+      },
+      {
+        "key": "COSMOS_107923__F162M__o004",
+        "filter": "F162M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03124
+      }
+    ]
+  },
+  "COSMOS_118438": {
+    "ra": 150.196541,
+    "dec": 2.464192,
+    "mosaics": [
+      {
+        "key": "COSMOS_118438__F140M__o004",
+        "filter": "F140M",
+        "obs": "o004",
+        "pa_deg": -68.548,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_118438__F182M__o004",
+        "filter": "F182M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_118438__F210M__o004",
+        "filter": "F210M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03123
+      },
+      {
+        "key": "COSMOS_118438__F250M__o004",
+        "filter": "F250M",
+        "obs": "o004",
+        "pa_deg": -68.06,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_118438__F300M__o004",
+        "filter": "F300M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_118438__F360M__o004",
+        "filter": "F360M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06291
+      },
+      {
+        "key": "COSMOS_118438__F460M__o004",
+        "filter": "F460M",
+        "obs": "o004",
+        "pa_deg": -68.061,
+        "pix_arcsec": 0.06292
+      },
+      {
+        "key": "COSMOS_118438__F162M__o004",
+        "filter": "F162M",
+        "obs": "o004",
+        "pa_deg": -68.549,
+        "pix_arcsec": 0.03124
+      }
+    ]
+  }
+}

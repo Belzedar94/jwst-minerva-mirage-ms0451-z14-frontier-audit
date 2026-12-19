@@ -1,0 +1,46 @@
+[
+  {
+    "figure": "fig1_minerva_eelg_refutations.png",
+    "dpi": 300,
+    "width_px": 5250,
+    "height_px": 3420,
+    "clipped_line_vertices": 0,
+    "text_legend_overlaps": 0,
+    "legend_data_overlaps": 0,
+    "text_out_of_canvas": 0,
+    "status": "PASS"
+  },
+  {
+    "figure": "fig2_controls_and_unreliable_bias_forensics.png",
+    "dpi": 300,
+    "width_px": 4650,
+    "height_px": 2940,
+    "clipped_line_vertices": 0,
+    "text_legend_overlaps": 0,
+    "legend_data_overlaps": 0,
+    "text_out_of_canvas": 0,
+    "status": "PASS"
+  },
+  {
+    "figure": "fig3_midis_mirage_and_uds81105.png",
+    "dpi": 300,
+    "width_px": 4650,
+    "height_px": 2820,
+    "clipped_line_vertices": 0,
+    "text_legend_overlaps": 0,
+    "legend_data_overlaps": 0,
+    "text_out_of_canvas": 0,
+    "status": "PASS"
+  },
+  {
+    "figure": "fig4_frontier_completeness_and_uvlf_limits.png",
+    "dpi": 300,
+    "width_px": 4620,
+    "height_px": 1980,
+    "clipped_line_vertices": 0,
+    "text_legend_overlaps": 0,
+    "legend_data_overlaps": 0,
+    "text_out_of_canvas": 0,
+    "status": "PASS"
+  }
+]

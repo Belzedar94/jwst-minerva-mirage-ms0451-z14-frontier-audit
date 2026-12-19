@@ -1,0 +1,588 @@
+{
+  "timestamp_utc": "2026-12-19T15:36:16Z",
+  "arxiv": {
+    "pos_ctrl_mom_z14": {
+      "status": "ok",
+      "n": 3,
+      "hits": [
+        {
+          "id": "2509.07695v2",
+          "published": "2025-09-09",
+          "title": "Beyond No Tension: JWST z > 10 Galaxies Push Simulations to the Limit"
+        },
+        {
+          "id": "2509.05459v2",
+          "published": "2025-09-05",
+          "title": "The possible accretion discs of GN-z11 at redshift z = 10.6, MoM-z14 at z = 14.44 and other high redshift objects"
+        },
+        {
+          "id": "2505.11263v2",
+          "published": "2025-05-16",
+          "title": "A Cosmic Miracle: A Remarkably Luminous Galaxy at $z_{\\rm{spec}}=14.44$ Confirmed with JWST"
+        }
+      ]
+    },
+    "pos_ctrl_midis_z17": {
+      "status": "ok",
+      "n": 0,
+      "hits": []
+    },
+    "minerva_jwst": {
+      "status": "ok",
+      "n": 7,
+      "hits": [
+        {
+          "id": "2612.12028v1",
+          "published": "2026-12-07",
+          "title": "MINERVA Medium Band JWST Photometry Reveals Two Newly Discovered Massive Quiescent Galaxies at $z\\sim6$"
+        },
+        {
+          "id": "2611.35791v1",
+          "published": "2026-11-26",
+          "title": "Illuminating Hubble-Dark Galaxies at Cosmic Noon and Beyond with JWST/MINERVA UDS-DR0"
+        },
+        {
+          "id": "2611.08563v1",
+          "published": "2026-11-05",
+          "title": "A combined PRIMER+MINERVA study of the evolution of $\\mathbf{[O\\mbox{III}]+H\u03b2}$ equivalent width from $\\mathbf{z=3}$ to $\\mathbf{z=8.5}$"
+        },
+        {
+          "id": "2610.40937v1",
+          "published": "2026-10-29",
+          "title": "The Size-Mass Relation and Inside-Out Quenching of Massive Quiescent Galaxies at $2<z<3$ with JWST PRIMER and MINERVA"
+        },
+        {
+          "id": "2610.35570v1",
+          "published": "2026-10-26",
+          "title": "SPAM: Survey Overview and JWST/NIRCam Multi-Band Photometry Catalog"
+        },
+        {
+          "id": "2606.02698v3",
+          "published": "2026-06-01",
+          "title": "Toward Unbreaking the Universe: MINERVA Measurements of Color Gradients in Massive Quiescent Galaxies Can Help Ease Too-Early Star Formation Tensions"
+        },
+        {
+          "id": "2507.19706v1",
+          "published": "2025-07-25",
+          "title": "MINERVA: A NIRCam Medium Band and MIRI Imaging Survey to Unlock the Hidden Gems of the Distant Universe"
+        }
+      ]
+    },
+    "minerva_7814": {
+      "status": "ok",
+      "n": 0,
+      "hits": []
+    },
+    "mirage_jwst": {
+      "status": "ok",
+      "n": 2,
+      "hits": [
+        {
+          "id": "2208.00007v2",
+          "published": "2022-07-29",
+          "title": "Expectations of the size evolution of massive galaxies at $3 \\leq z \\leq 6$ from the TNG50 simulation: the CEERS/JWST view"
+        },
+        {
+          "id": "2112.12821v2",
+          "published": "2021-12-23",
+          "title": "Observability of Forming Planets and their Circumplanetary Disks IV. -- with JWST & ELT"
+        }
+      ]
+    },
+    "mirage_10202": {
+      "status": "ok",
+      "n": 0,
+      "hits": []
+    },
+    "ms0451_5058_jwst": {
+      "status": "ok",
+      "n": 0,
+      "hits": []
+    },
+    "uds_119568": {
+      "status": "ok",
+      "n": 0,
+      "hits": []
+    },
+    "castellano_cosmos_ids": {
+      "status": "ok",
+      "n": 0,
+      "hits": []
+    }
+  },
+  "zenodo": {
+    "\"MINERVA\" \"JWST\"": {
+      "status": "ok",
+      "n": 5,
+      "hits": [
+        {
+          "id": 15028796,
+          "created": "2025-03-14",
+          "title": "Praeamastus minerva subsp. minerva"
+        },
+        {
+          "id": 12816886,
+          "created": "2024-07-29",
+          "title": "Precision Photometry Follow-up of High-Value Southern Hemisphere TESS Targets with Minerva-Australis"
+        },
+        {
+          "id": 10300560,
+          "created": "2023-12-28",
+          "title": "Minerva Head from the Roman Baths at Bath"
+        },
+        {
+          "id": 11448127,
+          "created": "2024-06-03",
+          "title": "Extending MINERvA Data Preservation for fuzz study"
+        },
+        {
+          "id": 18861016,
+          "created": "2026-03-07",
+          "title": "minerva"
+        }
+      ]
+    },
+    "\"MIRAGE\" \"10202\"": {
+      "status": "ok",
+      "n": 5,
+      "hits": [
+        {
+          "id": 7884463,
+          "created": "2023-05-01",
+          "title": "A visualidade em \"Rimbaud\", de Chacal: uma an\u00e1lise semi\u00f3tica"
+        },
+        {
+          "id": 1964791,
+          "created": "2018-12-05",
+          "title": "Mirage"
+        },
+        {
+          "id": 1781833,
+          "created": "2018-12-01",
+          "title": "Mirage"
+        },
+        {
+          "id": 15661829,
+          "created": "2025-06-14",
+          "title": "Figure 7 from: Grismer LL, Kaatz A, Grismer JL, Nguyen E, Grergory JJ, Wood Jr. PL, Murdoch ML, Anuar S, Onn CK, Muin MA, Pawangkhanant P, Suwannapoom C, Poyarkov NA, Quah ESH (2025) The taxonomy of Cyrtodactylus consobrinus (Peters, 1871) (Squamata, Gekkonidae) and the description of a new species from the Thai-Malay Peninsula. ZooKeys 1241: 105-137. https://doi.org/10.3897/zookeys.1241.149552"
+        },
+        {
+          "id": 23064109,
+          "created": "2026-09-30",
+          "title": "First draft mirage-striations-in-tvam-tutorial"
+        }
+      ]
+    },
+    "\"MIDIS-z17\"": {
+      "status": "ok",
+      "n": 0,
+      "hits": []
+    },
+    "\"COSMOS_84213\"": {
+      "status": "ok",
+      "n": 0,
+      "hits": []
+    },
+    "\"redshift-frontier-z14\"": {
+      "status": "ok",
+      "n": 1,
+      "hits": [
+        {
+          "id": 25378241,
+          "created": "2026-12-18",
+          "title": "First Eight-Band (F062-F213) NASA Roman Space Telescope Frontier Search Past z = 14.44: Deduplicated Geometry, Raw-Pixel Refutations, and 95% CL UV Luminosity Function Constraints Across z = 13.3-17.2"
+        }
+      ]
+    }
+  },
+  "skydex_live_github": {
+    "status": "ok",
+    "matching_main_files": [
+      "findings/assets/euclid-dr1-four-dspl-nisp-redshifts",
+      "findings/assets/euclid-dr1-four-dspl-nisp-redshifts/figure.webp",
+      "findings/assets/jwst-38-fields-z14-frontier-null",
+      "findings/assets/jwst-38-fields-z14-frontier-null/figure.webp",
+      "findings/assets/jwst-dja-roman-p1084-z14-frontier-null",
+      "findings/assets/jwst-dja-roman-p1084-z14-frontier-null/figure.webp",
+      "findings/assets/jwst-venus12-disjoint-z14-frontier-null",
+      "findings/assets/jwst-venus12-disjoint-z14-frontier-null/figure.webp",
+      "findings/assets/roman-1020-j102209p192655-dropout",
+      "findings/assets/roman-1020-j102209p192655-dropout/f062.webp",
+      "findings/assets/roman-1020-j102209p192655-dropout/f087.webp",
+      "findings/assets/roman-1020-j102209p192655-dropout/f106.webp",
+      "findings/assets/roman-1020-j102209p192655-dropout/f129.webp",
+      "findings/assets/roman-1020-j102209p192655-dropout/f158.webp",
+      "findings/assets/roman-1020-j102209p192655-dropout/f184.webp",
+      "findings/assets/roman-1020-j102209p192655-dropout/f213.webp",
+      "findings/assets/roman-1020-j102209p192655-dropout/two_explanations.webp",
+      "findings/assets/roman-1023-8band-f213-z15-frontier-null",
+      "findings/assets/roman-1023-8band-f213-z15-frontier-null/figure.webp",
+      "findings/assets/roman-1061-abell3128-dropouts",
+      "findings/assets/roman-1061-abell3128-dropouts/cand13.webp",
+      "findings/assets/roman-1061-abell3128-dropouts/cand15.webp",
+      "findings/assets/roman-1061-abell3128-dropouts/cand20.webp",
+      "findings/assets/roman-1061-abell3128-dropouts/cand21.webp",
+      "findings/assets/roman-1061-abell3128-dropouts/cand22.webp",
+      "findings/assets/roman-1061-abell3128-dropouts/cand23.webp",
+      "findings/assets/roman-1061-abell3128-dropouts/cand24.webp",
+      "findings/assets/roman-1061-abell3128-dropouts/hero.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/all_candidates_gallery.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/controls_and_1036_fluxscale.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/lead_blue_veto_stack.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/lead_f062.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/lead_f087.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/lead_f106.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/lead_f129.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/lead_f146.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/lead_f158.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/lead_f184.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/lead_f213.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/positive_ctrl_pr627_stamps.webp",
+      "findings/assets/roman-multifield-z9-z13-dropout-candidates/veff_uvlf_constraints.webp",
+      "findings/assets/roman-pfac-edfs-z7-dropout-candidates",
+      "findings/assets/roman-pfac-edfs-z7-dropout-candidates/all_candidates.webp",
+      "findings/assets/roman-pfac-edfs-z7-dropout-candidates/lead_f087.webp",
+      "findings/assets/roman-pfac-edfs-z7-dropout-candidates/lead_f106.webp",
+      "findings/assets/roman-pfac-edfs-z7-dropout-candidates/lead_f129.webp",
+      "findings/assets/roman-pfac-edfs-z7-dropout-candidates/lead_f158.webp",
+      "findings/assets/roman-pfac-edfs-z7-dropout-candidates/lead_f184.webp",
+      "findings/code/euclid-dr1-four-dspl-nisp-redshifts",
+      "findings/code/euclid-dr1-four-dspl-nisp-redshifts/results.json",
+      "findings/code/euclid-dr1-interacting-galaxy-candidates/render_and_redshifts.py",
+      "findings/code/euclid-roman-edfn-white-dwarf-candidates/hpm_recall_dropout_cal.txt",
+      "findings/code/five-multifacility-detached-outer-tnos-decam-cfht/2026_EZ177_568.psv",
+      "findings/code/five-multifacility-detached-outer-tnos-decam-cfht/2026_EZ177_W84.psv",
+      "findings/code/jwst-38-fields-z14-frontier-null",
+      "findings/code/jwst-38-fields-z14-frontier-null/results.json",
+      "findings/code/jwst-dja-roman-p1084-z14-frontier-null",
+      "findings/code/jwst-dja-roman-p1084-z14-frontier-null/fields_and_audit.csv",
+      "findings/code/jwst-dja-roman-p1084-z14-frontier-null/reproduce.py",
+      "findings/code/jwst-dja-roman-p1084-z14-frontier-null/summary.json",
+      "findings/code/jwst-published-z14-candidates-audit",
+      "findings/code/jwst-published-z14-candidates-audit/PREREG.md",
+      "findings/code/jwst-published-z14-candidates-audit/candidate_status.csv",
+      "findings/code/jwst-published-z14-candidates-audit/frozen_candidate_list.csv",
+      "findings/code/jwst-published-z14-candidates-audit/measure_cutouts.py",
+      "findings/code/jwst-published-z14-candidates-audit/nirspec_tests.csv",
+      "findings/code/jwst-published-z14-candidates-audit/reproduce.py",
+      "findings/code/jwst-venus12-disjoint-z14-frontier-null",
+      "findings/code/jwst-venus12-disjoint-z14-frontier-null/blinded_predictions_frozen.json",
+      "findings/code/jwst-venus12-disjoint-z14-frontier-null/clusters_12_audit.csv",
+      "findings/code/jwst-venus12-disjoint-z14-frontier-null/reproduce.py",
+      "findings/code/jwst-venus12-disjoint-z14-frontier-null/summary_and_controls.json",
+      "findings/code/roman-1020-j102209p192655-dropout",
+      "findings/code/roman-1020-j102209p192655-dropout/felobal_top200_fits.csv",
+      "findings/code/roman-1020-j102209p192655-dropout/model_band_fluxes.json",
+      "findings/code/roman-1020-j102209p192655-dropout/photometry.csv",
+      "findings/code/roman-1023-8band-f213-z15-frontier-null",
+      "findings/code/roman-1023-8band-f213-z15-frontier-null/reproduce_uvlf_limits.py",
+      "findings/code/roman-1023-8band-f213-z15-frontier-null/summary.json",
+      "findings/code/roman-1061-abell3128-dropouts",
+      "findings/code/roman-1061-abell3128-dropouts/candidates.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/00_fetch_ext.py",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/01_template_tracks.py",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/02_build_masters.py",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/03_map_1036_l2.py",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/04_preselect_and_controls.py",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/05_forced_phot_and_sersic.py",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/06_injections_and_veff.py",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/07_vet_survivors.py",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/08_make_figures_and_draft.py",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/chanA_final_candidates.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/chanA_stageA3_audit.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/chanB_stageB3_audit.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/channelA_uvlf_constraints.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/channelB_sersic_injection_veff.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/controls_pass1_summary.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/crossval_58sources_summary.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/empirical_depths_by_program.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/funnel_chanA_stageA1.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/funnel_chanB_stageB1.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/latent_and_dither_summary.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/minor_tables.txt",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/phot_sersic_lib.py",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/positive_ctrl_pr627_verified.csv",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/rules_and_amendments.md",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/run_all.sh",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/sed_J173616.2p732024.webp",
+      "findings/code/roman-multifield-z9-z13-dropout-candidates/sed_lib.py",
+      "findings/code/roman-pfac-changing-sources-2026/redshift_catalogues.txt",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/01_fetch_l3cat.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/01b_merge_1088.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/02_fetch_ext.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/02b_ee.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/03_colours.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/04_master.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/05_preselect.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/05b_positions.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/05c_quadcov.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/06_forced.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/06b_stack.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/07_known.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/07b_known_list.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/07c_known_recovery.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/08_select.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/08a_pass1.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/09_l2check.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/10_sheets.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/11_expected.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/12_euclid.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/12b_euclid_match.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/13_photoz.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/14_area.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/15_completeness.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/16_vet.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/17_novelty.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/18_concentration.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/19_final_table.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/20_euclid_dr1.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/21_controls.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/22_fluxscale.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/23_skydex_tns.sh",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/30_skydex_draft.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/31_stage.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/cand_concentration.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/cand_euclid.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/cand_euclid_dr1.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/cand_novelty.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/cand_skydex_tns.txt",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/candidates_final.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/cellwcs.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/completeness_real_1062.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/completeness_real_1084.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/controls_reversed_inspected.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/controls_summary.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/dwarf_like.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/expected_colours_summary.txt",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/extphot.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/known_recovery_cosmos.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/l2_summary.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/l3io.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/lflib.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/minor_tables.txt",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/other_vetted_sources.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/photlib.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/photoz.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/photoz_vetted.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/real_1062_survivors.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/real_1084_survivors.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/rejections_by_cause.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/rules_and_amendments.md",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/run_all.sh",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/run_fields.sh",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/sed_J035335.1m490931.webp",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/sed_J035550.0m484946.webp",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/sed_J035605.1m485854.webp",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/sed_J035741.2m493610.webp",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/sed_J173224.7p730123.webp",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/sed_J173439.6p731409.webp",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/sed_J173608.4p731153.webp",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/sed_J173631.3p730457.webp",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/sed_J173735.1p732000.webp",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/sed_J174106.8p730811.webp",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/sedlib.py",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/visual_inspection.csv",
+      "findings/code/roman-pfac-edfs-z7-dropout-candidates/when_free.sh",
+      "findings/euclid-dr1-four-dspl-nisp-redshifts.md",
+      "findings/followups/euclid-dr1-four-dspl-nisp-redshifts",
+      "findings/followups/euclid-dr1-four-dspl-nisp-redshifts/code",
+      "findings/followups/euclid-dr1-four-dspl-nisp-redshifts/code/dither-redteam-audit-silver9-only",
+      "findings/followups/euclid-dr1-four-dspl-nisp-redshifts/code/dither-redteam-audit-silver9-only/redteam_dspl_dither_audit.json",
+      "findings/followups/euclid-dr1-four-dspl-nisp-redshifts/dither-redteam-audit-silver9-only.md",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/assets/degree-ten-acceleration-and-redshift",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/assets/degree-ten-acceleration-and-redshift/audit.webp",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/basis.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/contrast.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/correlations.csv",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/counts.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/counts.txt",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/decomp.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/desi-results.txt",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/desi.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/desiget.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/download.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/full.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/noise.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/pairs.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/plot.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/projected.csv",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/regions.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/reproduce.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/response.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/seed.csv",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/split.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/tap.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/code/degree-ten-acceleration-and-redshift/verify.py",
+      "findings/followups/gaia-dr4-solar-acceleration-systematics/degree-ten-acceleration-and-redshift.md",
+      "findings/followups/roman-j035439-492257-transient/code/prism-null-and-classification/cls_redshift.py",
+      "findings/jwst-38-fields-z14-frontier-null.md",
+      "findings/jwst-dja-roman-p1084-z14-frontier-null.md",
+      "findings/jwst-published-z14-candidates-audit.md",
+      "findings/jwst-venus12-disjoint-z14-frontier-null.md",
+      "findings/roman-1020-j102209p192655-dropout.md",
+      "findings/roman-1023-8band-f213-z15-frontier-null.md",
+      "findings/roman-1061-abell3128-dropouts.md",
+      "findings/roman-multifield-z9-z13-dropout-candidates.md",
+      "findings/roman-pfac-edfs-z7-dropout-candidates.md"
+    ],
+    "total_open_prs_checked": 8,
+    "relevant_open_prs": [],
+    "disjoint_verified": {
+      "PID_7814_MINERVA_in_prior_skydex": false,
+      "PID_10202_MIRAGE_in_prior_skydex": false,
+      "MS0451_PID5058_in_prior_skydex": false,
+      "PRIMER_broadband_credited_to": "jwst-38-fields-z14-frontier-null (Wolk 2026); this work adds first 8-medium-band PID 7814 MINERVA re-audit"
+    },
+    "jwst_38_fields_files_checked": [
+      "results.json"
+    ]
+  },
+  "ned_tap_cone_5as": {
+    "UDS-81105": {
+      "status": "ok",
+      "n": 3,
+      "rows": [
+        {
+          "name": "WISEA J021744.14-050526.4",
+          "type": "IrS",
+          "z": "",
+          "sep_arcmin": ""
+        },
+        {
+          "name": "UKIDSS:[WQF2009] 050209",
+          "type": "VisS",
+          "z": "0.830000",
+          "sep_arcmin": "24.9B"
+        },
+        {
+          "name": "SSTSL2 J021744.24-050527.2",
+          "type": "VisS",
+          "z": "2.050000",
+          "sep_arcmin": "27.4B"
+        }
+      ]
+    },
+    "COSMOS_84213": {
+      "status": "ok",
+      "n": 1,
+      "rows": [
+        {
+          "name": "S-CANDELS J100023.31+021635.5",
+          "type": "IrS",
+          "z": "",
+          "sep_arcmin": ""
+        }
+      ]
+    },
+    "COSMOS_107923": {
+      "status": "ok",
+      "n": 4,
+      "rows": [
+        {
+          "name": "COSMOS 1990126",
+          "type": "G",
+          "z": "1.846400",
+          "sep_arcmin": "24.1i"
+        },
+        {
+          "name": "S-CANDELS J100025.24+022015.3",
+          "type": "IrS",
+          "z": "",
+          "sep_arcmin": ""
+        },
+        {
+          "name": "S-CANDELS J100025.30+022017.7",
+          "type": "IrS",
+          "z": "",
+          "sep_arcmin": ""
+        },
+        {
+          "name": "S-CANDELS J100025.65+022016.8",
+          "type": "IrS",
+          "z": "",
+          "sep_arcmin": ""
+        }
+      ]
+    },
+    "COSMOS_118438": {
+      "status": "ok",
+      "n": 3,
+      "rows": [
+        {
+          "name": "COSMOS 1982141",
+          "type": "G",
+          "z": "0.732000",
+          "sep_arcmin": "23.9i"
+        },
+        {
+          "name": "COSMOS 1982388",
+          "type": "G",
+          "z": "0.185000",
+          "sep_arcmin": "23.0i"
+        },
+        {
+          "name": "S-CANDELS J100035.15+022214.2",
+          "type": "IrS",
+          "z": "",
+          "sep_arcmin": ""
+        }
+      ]
+    },
+    "pos_ctrl_JADES_GS_z14_0": {
+      "status": "ok",
+      "n": 14,
+      "rows": [
+        {
+          "name": "JADES-GS-053.08294-27.85563",
+          "type": "G",
+          "z": "14.179600",
+          "sep_arcmin": ""
+        },
+        {
+          "name": "ACS-GC 90041993",
+          "type": "G",
+          "z": "0.131000",
+          "sep_arcmin": "23.6V"
+        },
+        {
+          "name": "CANDELS J033219.96-275122.0",
+          "type": "G",
+          "z": "0.113000",
+          "sep_arcmin": "23.6R"
+        },
+        {
+          "name": "GOODS-CDFS-MUSIC 05086",
+          "type": "G",
+          "z": "2.380000",
+          "sep_arcmin": "24.9V"
+        },
+        {
+          "name": "CANDELS J033219.84-275122.3",
+          "type": "IrS",
+          "z": "0.750000",
+          "sep_arcmin": ""
+        },
+        {
+          "name": "S-CANDELS J033219.97-275122.4",
+          "type": "IrS",
+          "z": "",
+          "sep_arcmin": ""
+        }
+      ]
+    }
+  },
+  "r2_additional_literature_and_skydex_credits": {
+    "skydex_roman_1023": "Wilson Ching Wai Fung (@wilsoncwfung), roman-1023-8band-f213-z15-frontier-null",
+    "ms0451_catalog_zenodo": "Singh (2026), doi:10.5281/zenodo.19394042 (4,547 MS-0451 entries; nearest 51\" and 38\" from MS0451_LW_1335/1352)",
+    "uds81105_almal2026": "Almal, Biswas & Wadadekar (2026, arXiv:2611.35791), ID 1174089 at 0.020\" (z_phot = 0.537, prior 0-15)",
+    "capotauro_papers": "Gandolfi et al. (2025, arXiv:2509.01664, z~32 proposal); Liu et al. (2026, arXiv:2608.07461, proper motion)",
+    "capers_cosmos35731": "Donnan et al. (CAPERS, arXiv:2610.12322, COSMOS-39810 z=3.66; DJA v4.4 z_best=3.653535)",
+    "ceers_93316": "Arrabal Haro et al. (2023, Nature 622, 707, z_spec = 4.91)",
+    "jades_gs_z14_0_alma": "Carniani et al. (2024, Nature 633, 318, z_spec = 14.32); Schouws et al. (2025, arXiv:2409.20549, [O III] 88um z = 14.1793)",
+    "castellano2025_note": "Castellano et al. (2025, arXiv:2504.05893v2) already favored lower-z for COSMOS_84213 & COSMOS_118438; MINERVA adds the 8-medium-band test."
+  }
+}

@@ -1,0 +1,6 @@
+target,z_pub,skydex1_status,verdict_dynamic,spike_band,spike_flux_raw_nJy,spike_err_raw_nJy,spike_snr,cal_all_pos,cal_clean_no_dnu_pos,cal_clean_flux_nJy,cal_clean_err_nJy,cal_p3_med,z_hi_unrest,chi2_hi_unrest,z_hi_zge14p5,chi2_hi_zge14p5,z_lo_minerva,type_lo,chi2_lo,delta_chi2_lo_minus_z14p5,delta_chi2_ee_corrected,delta_chi2_lo18_minus_z14p5,loo_without_spike_dChi2,p_z_gt_14p5
+MoM-z14,14.44,pos_control,CONFIRMED_POS_CONTROL,NONE,,,,N/A,N/A,,,,13.7,7.273,14.5,7.639,3.8,SB_modEL,8.961,1.322,0.432,1.322,,0.4056
+COSMOS_35731,15.9,ruled_out_NIRSpec,VALIDATED_LOWZ_NIRSPEC,F300M,22.7522,2.42,9.4,19/19,7/7,28.56,3.52,0.308,19.9,15.426,19.9,15.426,3.5,EELG_ext,5.516,-9.91,-8.651,-9.91,-2.824,0.01745
+COSMOS_84213,15.6,weakened_unrefuted,LOWZ_PREFERRED_MULTI_DITHER,F250M,22.6004,4.2966,5.26,11/12,8/9,22.83,4.48,0.338,13.1,17.022,17.7,17.363,2.8,EELG_ult,2.388,-14.975,-13.934,-14.975,-4.223,0.005
+COSMOS_107923,16.3,weakened_offset_nbr,HIGHZ_DISFAVORED_PENDING_SPEC,F300M,40.5169,3.7255,10.88,6/6,3/3,35.65,5.04,0.267,20.1,9.789,20.1,9.789,5.4,EELG_ult,0.442,-9.347,-6.746,-9.347,-0.341,0.03176
+COSMOS_118438,17.1,not_testable,HIGHZ_DISFAVORED_PENDING_SPEC,F300M,20.1386,6.2315,3.23,3/3,1/1,21.72,8.21,0.268,10.0,11.658,14.5,15.619,3.8,EELG_ult,8.621,-6.998,-6.568,-6.998,-4.015,0.12801

@@ -1,0 +1,82 @@
+{
+  "F090W": {
+    "source_program": "PRIMER_1837",
+    "key": "jwst/public/jw01837/L3/t/c1001/jw01837-c1001_t000_nircam_clear-f090w_i2d.fits",
+    "pix_arcsec": 0.03123
+  },
+  "F115W": {
+    "source_program": "PRIMER_1837",
+    "key": "jwst/public/jw01837/L3/t/o002/jw01837-o002_t002_nircam_clear-f115w_i2d.fits",
+    "pix_arcsec": 0.03123
+  },
+  "F140M": {
+    "source_program": "MINERVA_7814",
+    "key": "jwst/public/jw07814/L3/t/o002/jw07814-o002_t002_nircam_clear-f140m_i2d.fits",
+    "pix_arcsec": 0.03123
+  },
+  "F150W": {
+    "source_program": "PRIMER_1837",
+    "key": "jwst/public/jw01837/L3/t/o002/jw01837-o002_t002_nircam_clear-f150w_i2d.fits",
+    "pix_arcsec": 0.03123
+  },
+  "F162M": {
+    "source_program": "MINERVA_7814",
+    "key": "jwst/public/jw07814/L3/t/o002/jw07814-o002_t002_nircam_f150w2-f162m_i2d.fits",
+    "pix_arcsec": 0.03124
+  },
+  "F182M": {
+    "source_program": "MINERVA_7814",
+    "key": "jwst/public/jw07814/L3/t/o002/jw07814-o002_t002_nircam_clear-f182m_i2d.fits",
+    "pix_arcsec": 0.03123
+  },
+  "F200W": {
+    "source_program": "PRIMER_1837",
+    "key": "jwst/public/jw01837/L3/t/c1001/jw01837-c1001_t000_nircam_clear-f200w_i2d.fits",
+    "pix_arcsec": 0.03123
+  },
+  "F210M": {
+    "source_program": "MINERVA_7814",
+    "key": "jwst/public/jw07814/L3/t/o002/jw07814-o002_t002_nircam_clear-f210m_i2d.fits",
+    "pix_arcsec": 0.03123
+  },
+  "F250M": {
+    "source_program": "MINERVA_7814",
+    "key": "jwst/public/jw07814/L3/t/o002/jw07814-o002_t002_nircam_clear-f250m_i2d.fits",
+    "pix_arcsec": 0.06291
+  },
+  "F277W": {
+    "source_program": "PRIMER_1837",
+    "key": "jwst/public/jw01837/L3/t/o002/jw01837-o002_t002_nircam_clear-f277w_i2d.fits",
+    "pix_arcsec": 0.06291
+  },
+  "F300M": {
+    "source_program": "MINERVA_7814",
+    "key": "jwst/public/jw07814/L3/t/o002/jw07814-o002_t002_nircam_clear-f300m_i2d.fits",
+    "pix_arcsec": 0.06291
+  },
+  "F356W": {
+    "source_program": "PRIMER_1837",
+    "key": "jwst/public/jw01837/L3/t/o002/jw01837-o002_t002_nircam_clear-f356w_i2d.fits",
+    "pix_arcsec": 0.06291
+  },
+  "F360M": {
+    "source_program": "MINERVA_7814",
+    "key": "jwst/public/jw07814/L3/t/o002/jw07814-o002_t002_nircam_clear-f360m_i2d.fits",
+    "pix_arcsec": 0.06291
+  },
+  "F410M": {
+    "source_program": "PRIMER_1837",
+    "key": "jwst/public/jw01837/L3/t/o002/jw01837-o002_t002_nircam_clear-f410m_i2d.fits",
+    "pix_arcsec": 0.06291
+  },
+  "F444W": {
+    "source_program": "PRIMER_1837",
+    "key": "jwst/public/jw01837/L3/t/o002/jw01837-o002_t002_nircam_clear-f444w_i2d.fits",
+    "pix_arcsec": 0.06292
+  },
+  "F460M": {
+    "source_program": "MINERVA_7814",
+    "key": "jwst/public/jw07814/L3/t/o002/jw07814-o002_t002_nircam_clear-f460m_i2d.fits",
+    "pix_arcsec": 0.06292
+  }
+}

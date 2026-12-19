@@ -1,0 +1,457 @@
+[
+  {
+    "key": "cal_000",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003002_04201_00001_nrcblong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_001",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003002_04201_00002_nrcblong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_002",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003002_04201_00003_nrcblong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_003",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003005_04201_00001_nrcblong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_004",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003005_04201_00002_nrcblong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_005",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003005_04201_00003_nrcblong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_006",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003020_04201_00001_nrcalong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_007",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003020_04201_00002_nrcalong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_008",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003020_04201_00003_nrcalong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_009",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003021_04201_00001_nrcblong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_010",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003021_04201_00002_nrcblong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_011",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003021_04201_00003_nrcblong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_012",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003024_04201_00001_nrcalong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_013",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814003024_04201_00003_nrcalong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_014",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814004009_04201_00002_nrcblong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_015",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814004015_04201_00001_nrcblong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_016",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814004015_04201_00002_nrcblong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_017",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814004015_04201_00003_nrcblong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_018",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814003003_02201_00001_nrcblong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_019",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814003003_02201_00002_nrcblong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_020",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814003003_02201_00003_nrcblong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_021",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814004012_02201_00001_nrcalong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_022",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814004012_02201_00002_nrcalong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_023",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814004012_02201_00003_nrcalong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_024",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814004017_02201_00001_nrcalong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_025",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814004017_02201_00002_nrcalong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_026",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814004017_02201_00003_nrcalong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_027",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814004023_02201_00001_nrcblong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_028",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814004023_02201_00002_nrcblong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_029",
+    "target": "COSMOS_84213",
+    "filter": "F250M",
+    "file": "jw07814004023_02201_00003_nrcblong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_030",
+    "target": "COSMOS_107923",
+    "filter": "F300M",
+    "file": "jw07814004001_04201_00001_nrcblong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_031",
+    "target": "COSMOS_107923",
+    "filter": "F300M",
+    "file": "jw07814004001_04201_00002_nrcblong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_032",
+    "target": "COSMOS_107923",
+    "filter": "F300M",
+    "file": "jw07814004001_04201_00003_nrcblong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_033",
+    "target": "COSMOS_107923",
+    "filter": "F300M",
+    "file": "jw07814004004_04201_00001_nrcblong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_034",
+    "target": "COSMOS_107923",
+    "filter": "F300M",
+    "file": "jw07814004004_04201_00002_nrcblong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_035",
+    "target": "COSMOS_107923",
+    "filter": "F300M",
+    "file": "jw07814004004_04201_00003_nrcblong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_036",
+    "target": "COSMOS_118438",
+    "filter": "F300M",
+    "file": "jw07814004003_04201_00001_nrcalong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_037",
+    "target": "COSMOS_118438",
+    "filter": "F300M",
+    "file": "jw07814004003_04201_00002_nrcalong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_038",
+    "target": "COSMOS_118438",
+    "filter": "F300M",
+    "file": "jw07814004003_04201_00003_nrcalong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_039",
+    "target": "UDS-81105",
+    "filter": "F140M",
+    "file": "jw07814002014_02201_00001_nrca1_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_040",
+    "target": "UDS-81105",
+    "filter": "F140M",
+    "file": "jw07814002014_02201_00002_nrca1_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_041",
+    "target": "UDS-81105",
+    "filter": "F140M",
+    "file": "jw07814002014_02201_00003_nrca1_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_042",
+    "target": "UDS-81105",
+    "filter": "F162M",
+    "file": "jw07814002014_04201_00001_nrca1_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_043",
+    "target": "UDS-81105",
+    "filter": "F162M",
+    "file": "jw07814002014_04201_00002_nrca1_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_044",
+    "target": "UDS-81105",
+    "filter": "F162M",
+    "file": "jw07814002014_04201_00003_nrca1_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_045",
+    "target": "UDS-81105",
+    "filter": "F182M",
+    "file": "jw07814002014_06201_00001_nrca1_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_046",
+    "target": "UDS-81105",
+    "filter": "F182M",
+    "file": "jw07814002014_06201_00002_nrca1_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_047",
+    "target": "UDS-81105",
+    "filter": "F182M",
+    "file": "jw07814002014_06201_00003_nrca1_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_048",
+    "target": "UDS-81105",
+    "filter": "F210M",
+    "file": "jw07814002014_08201_00001_nrca1_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_049",
+    "target": "UDS-81105",
+    "filter": "F210M",
+    "file": "jw07814002014_08201_00002_nrca1_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_050",
+    "target": "UDS-81105",
+    "filter": "F210M",
+    "file": "jw07814002014_08201_00003_nrca1_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_051",
+    "target": "UDS-81105",
+    "filter": "F250M",
+    "file": "jw07814002014_02201_00001_nrcalong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_052",
+    "target": "UDS-81105",
+    "filter": "F250M",
+    "file": "jw07814002014_02201_00002_nrcalong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_053",
+    "target": "UDS-81105",
+    "filter": "F250M",
+    "file": "jw07814002014_02201_00003_nrcalong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_054",
+    "target": "UDS-81105",
+    "filter": "F300M",
+    "file": "jw07814002014_04201_00001_nrcalong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_055",
+    "target": "UDS-81105",
+    "filter": "F300M",
+    "file": "jw07814002014_04201_00002_nrcalong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_056",
+    "target": "UDS-81105",
+    "filter": "F300M",
+    "file": "jw07814002014_04201_00003_nrcalong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_057",
+    "target": "UDS-81105",
+    "filter": "F360M",
+    "file": "jw07814002014_06201_00001_nrcalong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_058",
+    "target": "UDS-81105",
+    "filter": "F360M",
+    "file": "jw07814002014_06201_00002_nrcalong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_059",
+    "target": "UDS-81105",
+    "filter": "F360M",
+    "file": "jw07814002014_06201_00003_nrcalong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_060",
+    "target": "UDS-81105",
+    "filter": "F460M",
+    "file": "jw07814002014_08201_00001_nrcalong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_061",
+    "target": "UDS-81105",
+    "filter": "F460M",
+    "file": "jw07814002014_08201_00002_nrcalong_cal.fits",
+    "dither": "2"
+  },
+  {
+    "key": "cal_062",
+    "target": "UDS-81105",
+    "filter": "F460M",
+    "file": "jw07814002014_08201_00003_nrcalong_cal.fits",
+    "dither": "3"
+  },
+  {
+    "key": "cal_063",
+    "target": "MIDIS-z17-1",
+    "filter": "F356W",
+    "file": "jw10202006001_06101_00001_nrcblong_cal.fits",
+    "dither": "1"
+  },
+  {
+    "key": "cal_064",
+    "target": "COSMOS_35731",
+    "filter": "F300M",
+    "file": "jw07814004009_04201_00001_nrcblong_cal.fits",
+    "dither": "1"
+  }
+]
